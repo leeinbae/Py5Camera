@@ -1,0 +1,11 @@
+camera:
+  device: "/dev/video0"
+  width: 1280
+  height: 720
+  framerate: 30
+stream:
+  port: 8554
+  mountpoint: "camera"
+  encoder: "auto"
+  bitrate: 2000
+  enable_audio: false

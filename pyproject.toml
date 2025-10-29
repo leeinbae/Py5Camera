@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "camera-streaming-service"
+version = "0.1.0"
+description = "USB camera streaming service exposing an RTSP endpoint for VLC clients."
+authors = ["Streaming Team <dev@camera.local>"]
+readme = "README.md"
+packages = [
+  { include = "camera_service", from = "src" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+PyGObject = "^3.44.1"
+PyYAML = "^6.0.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.1.1"
+black = "^24.3.0"
+ruff = "^0.4.0"
+
+[tool.poetry.scripts]
+camera-service = "camera_service.main:main"
+
+[build-system]
+requires = ["poetry-core>=1.6.0"]
+build-backend = "poetry.core.masonry.api"
